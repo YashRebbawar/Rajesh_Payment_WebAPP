@@ -181,19 +181,19 @@ document.addEventListener('DOMContentLoaded', function () {
         upi: {
             currency: fiatCurrency,
             minAmount: fiatMinAmount,
-            maxAmount: 100000,
+            maxAmount: 500000,
             step: '1',
             feeRate: 0.016,
-            rangeText: `${fiatMinAmount.toLocaleString()} - 100,000 ${fiatCurrency}`,
+            rangeText: `${fiatMinAmount.toLocaleString()} - 500,000 ${fiatCurrency}`,
             feeLabel: '1.6%'
         },
         imps: {
             currency: fiatCurrency,
             minAmount: fiatMinAmount,
-            maxAmount: 100000,
+            maxAmount: 500000,
             step: '1',
             feeRate: 0.016,
-            rangeText: `${fiatMinAmount.toLocaleString()} - 100,000 ${fiatCurrency}`,
+            rangeText: `${fiatMinAmount.toLocaleString()} - 500,000 ${fiatCurrency}`,
             feeLabel: '1.6%'
         },
         usdt: {

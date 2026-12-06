@@ -158,14 +158,14 @@
         <div class="amount-input-wrapper">
           <input type="number" id="amount" placeholder="0"
             min="{{ fiat_min_amount }}"
-            max="100000"
+            max="500000"
             step="1"
             oninput="document.getElementById('amount-field').classList.toggle('filled', this.value !== '')">
           <span class="currency-label">{% if account.currency == 'USD' %}INR{% else %}{{ account.currency }}{% endif %}</span>
         </div>
       </div>
       <div class="amount-range">
-        {% if account.account_type == 'standard' %}1,000 – 1,00,000{% else %}50,000 – 1,00,000{% endif %}
+        {% if account.account_type == 'standard' %}1,000 – 5,00,000{% else %}50,000 – 5,00,000{% endif %}
         {% if account.currency == 'USD' %}INR{% else %}{{ account.currency }}{% endif %}
       </div>
     </div>
