@@ -1236,7 +1236,7 @@ def initiate_payment():
             fee_rate = 0.019
         elif payment_method in ['imps', 'upi']:
             min_amount = get_deposit_min_amount(user['_id'], account, payment_method)
-            max_amount = 100000
+            max_amount = 500000
             if amount < min_amount or amount > max_amount:
                 return jsonify({'success': False, 'message': f'{payment_method.upper()} deposit amount must be between {min_amount} and {max_amount}'})
             currency = 'INR' if account['currency'] == 'USD' else account['currency']
